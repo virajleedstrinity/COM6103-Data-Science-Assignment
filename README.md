@@ -31,8 +31,7 @@ https://data.police.uk/
 Live Dashboard
  Local URL: http://localhost:8501
   Network URL: http://192.168.0.41:8501
-How to run the code from vs studio in the terminal paste this command 
-•python -m streamlit run appy.py
+How to run the code from vs studio open appy.py file open a termianl and pate python -m streamlit run appy.py and it will lunch the dashboard as the termianl is acting as my server and i will not work by using the links.
 
 GitHub Repository
 •https://github.com/virajleedstrinity/COM6103-Data-Science-Assignment
